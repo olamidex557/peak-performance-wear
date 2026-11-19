@@ -58,7 +58,7 @@ const products = [
     category: "Women",
     description: "Easy support, wherever your day takes you.",
     price: 124,
-    image: "/kinetic-campaign.webp",
+    image: "/kinetic-product-lime.webp",
     tone: "swatch-signal",
     label: "NEW COLOR",
   },
