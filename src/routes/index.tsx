@@ -28,7 +28,8 @@ const products = [
     category: "Women",
     description: "A second-skin feel for the long way around.",
     price: 88,
-    image: "/kinetic-product-leggings.webp",
+    image: "/kinetic-product-leggings-black.webp",
+    imageAlt: "Black woman wearing a forest-green sports bra and legging set",
     tone: "swatch-forest",
     label: "BEST SELLER",
   },
@@ -38,7 +39,8 @@ const products = [
     category: "Women",
     description: "The set you reach for, rep after rep.",
     price: 112,
-    image: "/kinetic-product-set.webp",
+    image: "/kinetic-product-set-black.webp",
+    imageAlt: "Black woman wearing a deep berry training set",
     tone: "swatch-berry",
     label: "JUST IN",
   },
@@ -48,7 +50,8 @@ const products = [
     category: "Men",
     description: "A light layer for the warm-up and beyond.",
     price: 96,
-    image: "/kinetic-product-top.webp",
+    image: "/kinetic-product-top-black.webp",
+    imageAlt: "Black man wearing a charcoal training jacket and shorts",
     tone: "swatch-smoke",
     label: null,
   },
@@ -58,7 +61,8 @@ const products = [
     category: "Women",
     description: "Easy support, wherever your day takes you.",
     price: 124,
-    image: "/kinetic-product-lime.webp",
+    image: "/kinetic-product-lime-black.webp",
+    imageAlt: "Black woman wearing a chartreuse sports bra and leggings",
     tone: "swatch-signal",
     label: "NEW COLOR",
   },
@@ -261,8 +265,8 @@ function Index() {
         <section aria-labelledby="campaign-title" className="px-3 pt-3 md:px-6 md:pt-6">
           <div className="relative mx-auto aspect-[4/5] max-h-[790px] max-w-[1560px] overflow-hidden bg-muted md:aspect-[16/8]">
             <img
-              src="/kinetic-campaign.webp"
-              alt="Athlete in Kinetic lime training wear at the studio"
+              src="/kinetic-campaign-black.webp"
+              alt="Black athlete in Kinetic lime training wear, stepping onto a box in a sunlit studio"
               fetchPriority="high"
               className="absolute inset-0 size-full object-cover object-[67%_center] md:object-center"
             />
@@ -339,7 +343,7 @@ function Index() {
                     <div className="relative aspect-[4/5] overflow-hidden bg-muted">
                       <img
                         src={product.image}
-                        alt={product.name}
+                        alt={product.imageAlt}
                         loading="lazy"
                         className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.025]"
                       />
